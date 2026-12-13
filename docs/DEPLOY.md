@@ -95,4 +95,6 @@ npx wrangler secret put ACCESS_TOKEN
 
 删除旧 Worker 后重新创建的 Durable Object **是新的存储空间**；旧任务、消息和已保存模型配置不能假设会自动恢复。不要将新安装误认为原实例的原地升级。
 
+如果你需要微信桥、多子 Agent 或完整宿主机工具链，建议改用自托管版 [pi-durable-assistant](https://github.com/xiaomoBoy/pi-durable-assistant)，云端选机可参考 [传家宝 VPS 实时现货监控](https://www.legacyvps.com/scanidc/budget/20-50)。
+
 项目源码：[pi-durable-edge](https://github.com/xiaomoBoy/pi-durable-edge) · [PiHarness](https://developers.cloudflare.com/agents/harnesses/pi/) · [Workers Builds](https://developers.cloudflare.com/workers/ci-cd/builds/)。
